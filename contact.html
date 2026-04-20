@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — Spice Trail Restaurant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="inner-page">
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="spice_trail_restaurant.html"
+          >Spice<span>Trail</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item ms-2" id="authNavItem">
+              <button class="btn-saffron btn" onclick="openAuth()">
+                <span>Sign In</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section
+      class="hero-page"
+      style="
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(28, 14, 5, 0.7),
+            rgba(28, 14, 5, 0.5)
+          ),
+          url('./assets/talking-client.jpg')
+            center 10% /cover;
+
+      "
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1
+              class="hero-title fade-in-up"
+              style="font-size: clamp(2.5rem, 6vw, 5rem)"
+            >
+              Get in <em>Touch</em>
+            </h1>
+            <p class="hero-sub fade-in-up delay-1" style="max-width: 500px">
+              We'd love to hear from you. Reach out with any questions or
+              reservations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CONTACT SECTION ══════════════ -->
+    <section
+      id="contact-main"
+      style="background: var(--ivory); padding: 7rem 0"
+    >
+      <div class="container">
+        <div class="row g-5">
+          <!-- Contact Information -->
+          <div class="col-lg-5">
+            <div class="contact-info-section">
+              <div class="mb-5">
+                <div class="ornament left">Get In Touch</div>
+                <h2
+                  class="display-font"
+                  style="
+                    font-size: 2.5rem;
+                    font-weight: 300;
+                    margin-bottom: 1.5rem;
+                  "
+                >
+                  Contact <em style="color: var(--saffron-light)">Details</em>
+                </h2>
+                <div class="section-divider left"></div>
+              </div>
+
+              <!-- Contact Item 1 -->
+              <div class="contact-info-item">
+                <div class="icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div>
+                  <h6>Address</h6>
+                  <p>
+                    42 Spice Lane, Bandra West <br />
+                    Mumbai, Maharashtra 400050<br />
+                    India
+                  </p>
+                </div>
+              </div>
+
+              <!-- Contact Item 2 -->
+              <div class="contact-info-item">
+                <div class="icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div>
+                  <h6>Phone</h6>
+                  <p>
+                    +91 22 1234 5678<br />
+                    +91 98765 43210
+                  </p>
+                </div>
+              </div>
+
+              <!-- Contact Item 3 -->
+              <div class="contact-info-item">
+                <div class="icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div>
+                  <h6>Email</h6>
+                  <p>
+                    info@spicetrail.com<br />
+                    reservations@spicetrail.com
+                  </p>
+                </div>
+              </div>
+
+              <!-- Contact Item 4 -->
+              <div class="contact-info-item">
+                <div class="icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div>
+                  <h6>Opening Hours</h6>
+                  <p>
+                    Mon - Thu: 11:30 AM - 11:00 PM<br />
+                    Fri - Sat: 11:30 AM - 12:00 AM<br />
+                    Sunday: 12:00 PM - 11:00 PM
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-7">
+            <div class="contact-form-section">
+              <h3
+                class="display-font"
+                style="font-size: 2rem; font-weight: 300; margin-bottom: 2rem"
+              >
+                Send us a <em style="color: var(--saffron)">Message</em>
+              </h3>
+              <form class="contact-form">
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Your name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="your@email.com"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="+91 98765 43210"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="How can we help?"
+                    required
+                  />
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label">Message</label>
+                  <textarea
+                    class="form-control"
+                    rows="6"
+                    placeholder="Your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn-saffron btn">
+                  <span>Send Message</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ MAP SECTION ══════════════ -->
+    <section style="background: var(--cream); padding: 7rem 0">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-font" style="font-size: 2.5rem; font-weight: 300">
+            Visit Us <em style="color: var(--saffron-light)">Today</em>
+          </h2>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-container">
+          <div class="map-placeholder">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15183.048453680925!2d72.81933309220507!3d19.054499045242462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e123f8d27b%3A0x437996b49a236a78!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e1!3m2!1sen!2sin!4v1776588281294!5m2!1sen!2sin"
+              width="100%"
+              height="400"
+              style="border: 0; border-radius: 8px"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer id="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand mb-3">
+              Spice<span style="color: var(--saffron)">Trail</span>
+            </div>
+            <p class="mb-4">
+              Bringing the soul of India's spice routes to your table since
+              1998.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="social-icon"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="https://www.x.com/" class="social-icon"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a href="https://www.youtube.com/" class="social-icon"
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Visit</h6>
+            <ul class="list-unstyled">
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="events.html">Private Dining</a></li>
+              <li>
+                <a href="spice_trail_restaurant.html#reservations"
+                  >Reservations</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6>Stay Updated</h6>
+            <p class="mb-3">
+              Join our mailing list for recipes, events and exclusive offers.
+            </p>
+            <div class="d-flex gap-0">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Your email address"
+              />
+              <button class="btn-saffron btn"><span>Subscribe</span></button>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p style="font-size: 0.75rem; margin: 0">
+              © 2025 Spice Trail Restaurant. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" style="font-size: 0.75rem; margin-right: 1.5rem"
+              >Privacy Policy</a
+            >
+            <a href="#" style="font-size: 0.75rem">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════ BACK TO TOP ══════════════ -->
+    <button
+      id="backTop"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

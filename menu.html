@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu — Spice Trail Restaurant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="inner-page">
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="spice_trail_restaurant.html"
+          >Spice<span>Trail</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item ms-2" id="authNavItem">
+              <button class="btn-saffron btn" onclick="openAuth()">
+                <span>Sign In</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section
+      class="hero-page"
+      style="
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(28, 14, 5, 0.7),
+            rgba(28, 14, 5, 0.5)
+          ),
+          url(./assets/menu.jpg)
+            center/cover;
+      "
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1
+              class="hero-title fade-in-up"
+              style="font-size: clamp(2.5rem, 6vw, 5rem)"
+            >
+              Our <em>Signature</em><br />Menu
+            </h1>
+            <p class="hero-sub fade-in-up delay-1" style="max-width: 500px">
+              Crafted from age-old recipes, using spices sourced directly from
+              farms across India.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ MENU SECTION ══════════════ -->
+    <section id="menu" style="background: var(--warm-dark); padding: 7rem 0">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Culinary Journey</div>
+          <h2
+            class="display-font"
+            style="font-size: 3rem; font-weight: 300; color: #fff"
+          >
+            Explore Our <em style="color: var(--saffron-light)">Dishes</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+
+        <!-- Menu Tabs -->
+        <ul class="nav menu-tabs justify-content-center mb-5" id="menuTab">
+          <li class="nav-item">
+            <button
+              class="nav-link active"
+              data-bs-toggle="tab"
+              data-bs-target="#starters"
+            >
+              Starters
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#mains"
+            >
+              Mains
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#breads"
+            >
+              Breads & Rice
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#desserts"
+            >
+              Desserts
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#drinks"
+            >
+              Drinks
+            </button>
+          </li>
+        </ul>
+
+        <!-- Menu Content -->
+        <div class="tab-content" id="menuTabContent">
+          <!-- STARTERS -->
+          <div class="tab-pane fade show active" id="starters">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=300&q=80"
+                    alt="Punjabi Samosa"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Punjabi Samosa <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Crispy pastry filled with spiced potatoes and peas, served
+                      with tamarind chutney.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹180</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1625398407796-82650a8c135f?w=300&q=80"
+                    alt="Seekh Kebab"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Seekh Kebab <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Minced lamb with garam masala, herbs, grilled over
+                      charcoal in tandoor.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹420</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=300&q=80"
+                    alt="Pani Puri"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Pani Puri <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Hollow crispy shells filled with tangy tamarind water,
+                      chickpeas and chutney.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹160</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=300&q=80"
+                    alt="Paneer Tikka"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Paneer Tikka
+                      <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Marinated cottage cheese cubes grilled in tandoor with
+                      peppers and onions.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹380</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=300&q=80"
+                    alt="Dahi Puri"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Dahi Puri <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Crispy shells with yoghurt, sev, tamarind, and fresh
+                      coriander chutney.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹180</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300&q=80"
+                    alt="Chicken 65"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Chicken 65 <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Deep-fried chicken marinated in red chillies, yoghurt and
+                      curry leaves.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹460</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAINS -->
+          <div class="tab-pane fade" id="mains">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=300&q=80"
+                    alt="Butter Chicken"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Murgh Makhani <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Slow-cooked chicken in rich tomato-cream sauce with
+                      fenugreek and butter.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹580</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=300&q=80"
+                    alt="Rogan Josh"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Rogan Josh <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Kashmiri slow-braised lamb with whole spices, Kashmiri
+                      chilli and dry ginger.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹680</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=300&q=80"
+                    alt="Dal Makhani"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Dal Makhani <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Black lentils simmered overnight with cream and butter. A
+                      Punjab staple.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹380</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&q=80"
+                    alt="Biryani"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Hyderabadi Biryani
+                      <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Dum-cooked fragrant basmati with marinated chicken,
+                      saffron and fried onions.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹720</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=300&q=80"
+                    alt="Palak Paneer"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Palak Paneer <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Fresh cottage cheese in velvety spinach gravy tempered
+                      with cumin and garlic.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹420</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1609822668635-ebc37f1edb33?w=300&q=80"
+                    alt="Prawn Masala"
+                  />
+                  <div class="dish-details">
+                    <h6>
+                      Goan Prawn Masala
+                      <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Tiger prawns cooked in coconut-based masala with kokum and
+                      fresh curry leaves.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹820</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BREADS & RICE -->
+          <div class="tab-pane fade" id="breads">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1509358271058-acd22cc93898?w=300&q=80"
+                    alt="Garlic Naan"
+                  />
+                  <div class="dish-details">
+                    <h6>Garlic Butter Naan</h6>
+                    <p>
+                      Leavened bread brushed with garlic-infused butter, baked
+                      in tandoor.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹120</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300&q=80"
+                    alt="Laccha Paratha"
+                  />
+                  <div class="dish-details">
+                    <h6>Laccha Paratha</h6>
+                    <p>
+                      Multi-layered whole-wheat flatbread, flaky and pan-roasted
+                      with ghee.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹100</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&q=80"
+                    alt="Jeera Rice"
+                  />
+                  <div class="dish-details">
+                    <h6>Jeera Rice</h6>
+                    <p>
+                      Fragrant basmati steamed with cumin seeds and whole
+                      spices.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹200</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=300&q=80"
+                    alt="Amritsari Kulcha"
+                  />
+                  <div class="dish-details">
+                    <h6>Amritsari Kulcha</h6>
+                    <p>
+                      Oven-baked fluffy bread stuffed with spiced potatoes and
+                      onion.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹160</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESSERTS -->
+          <div class="tab-pane fade" id="desserts">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300&q=80"
+                    alt="Gulab Jamun"
+                  />
+                  <div class="dish-details">
+                    <h6>Gulab Jamun</h6>
+                    <p>
+                      Soft milk-solid dumplings soaked in rose-flavoured sugar
+                      syrup. Served warm.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹200</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300&q=80"
+                    alt="Pistachio Kulfi"
+                  />
+                  <div class="dish-details">
+                    <h6>Pistachio Kulfi</h6>
+                    <p>
+                      Dense, slow-frozen Indian ice cream with cardamom and
+                      crushed pistachios.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹220</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1548365328-8c6db3220e4c?w=300&q=80"
+                    alt="Saffron Kheer"
+                  />
+                  <div class="dish-details">
+                    <h6>Saffron Kheer</h6>
+                    <p>
+                      Slow-cooked rice pudding with saffron, almonds, and
+                      rosewater.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹220</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&q=80"
+                    alt="Mishti Doi Rasgulla"
+                  />
+                  <div class="dish-details">
+                    <h6>Mishti Doi Rasgulla</h6>
+                    <p>
+                      Spongy chhena balls in light syrup, served with sweetened
+                      Bengali yoghurt.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹240</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DRINKS -->
+          <div class="tab-pane fade" id="drinks">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1545496169-1e0d6f30e0be?w=300&q=80"
+                    alt="Rose Lassi"
+                  />
+                  <div class="dish-details">
+                    <h6>Rose Lassi</h6>
+                    <p>
+                      Chilled yoghurt blended with rose essence, sugar, and
+                      crushed ice.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹160</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&q=80"
+                    alt="Masala Chai"
+                  />
+                  <div class="dish-details">
+                    <h6>Masala Chai</h6>
+                    <p>
+                      Spiced tea brewed with ginger, cardamom, cloves and Assam
+                      tea leaves.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹100</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=300&q=80"
+                    alt="Alphonso Mango Lassi"
+                  />
+                  <div class="dish-details">
+                    <h6>Alphonso Mango Lassi</h6>
+                    <p>
+                      Seasonal Alphonso mango blended with hung curd and a touch
+                      of cardamom.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹200</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="dish-card-grid">
+                  <img
+                    src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=300&q=80"
+                    alt="Jal Jeera"
+                  />
+                  <div class="dish-details">
+                    <h6>Jal Jeera</h6>
+                    <p>
+                      Refreshing summer drink with cumin, mint, and tamarind.
+                      Non-alcoholic.
+                    </p>
+                    <div class="dish-footer">
+                      <span class="price">₹80</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer id="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand mb-3">
+              Spice<span style="color: var(--saffron)">Trail</span>
+            </div>
+            <p class="mb-4">
+              Bringing the soul of India's spice routes to your table since
+              1998. Authentic flavours, warm hospitality.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="social-icon"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="https://www.x.com/" class="social-icon"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a href="https://www.youtube.com/" class="social-icon"
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Visit</h6>
+            <ul class="list-unstyled">
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="events.html">Private Dining</a></li>
+              <li>
+                <a href="spice_trail_restaurant.html#reservations"
+                  >Reservations</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6>Stay Updated</h6>
+            <p class="mb-3">
+              Join our mailing list for recipes, events and exclusive offers.
+            </p>
+            <div class="d-flex gap-0">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Your email address"
+              />
+              <button class="btn-saffron btn"><span>Subscribe</span></button>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p style="font-size: 0.75rem; margin: 0">
+              © 2025 Spice Trail Restaurant. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" style="font-size: 0.75rem; margin-right: 1.5rem"
+              >Privacy Policy</a
+            >
+            <a href="#" style="font-size: 0.75rem">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════ BACK TO TOP ══════════════ -->
+    <button
+      id="backTop"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

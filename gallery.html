@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery — Spice Trail Restaurant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="inner-page">
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="spice_trail_restaurant.html"
+          >Spice<span>Trail</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item ms-2" id="authNavItem">
+              <button class="btn-saffron btn" onclick="openAuth()">
+                <span>Sign In</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section
+      class="hero-page"
+      style="
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(28, 14, 5, 0.7),
+            rgba(28, 14, 5, 0.5)
+          ),
+          url(./assets/restaurant-gallery.jpg)
+            center 50% /cover;
+      "
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1
+              class="hero-title fade-in-up"
+              style="font-size: clamp(2.5rem, 6vw, 5rem)"
+            >
+              Visual <em>Journey</em>
+            </h1>
+            <p class="hero-sub fade-in-up delay-1" style="max-width: 500px">
+              Explore the colours, textures, and artistry that define Spice
+              Trail.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ GALLERY SECTION ══════════════ -->
+    <section
+      id="gallery-main"
+      style="background: var(--cream); padding: 7rem 0"
+    >
+      <div class="container-fluid">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Visual Stories</div>
+          <h2 class="display-font" style="font-size: 3rem; font-weight: 300">
+            Our <em style="color: var(--saffron-light)">Gallery</em>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="gallery-masonry">
+          <!-- Image 1 - Large -->
+          <div class="gallery-item lg">
+            <img
+              src="./assets/ambience.jpg"
+              alt="Restaurant ambiance"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Restaurant Ambiance</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80"
+              alt="Signature dishes"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Signature Dishes</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80"
+              alt="Indian cuisine"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Indian Cuisine</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&q=80"
+              alt="Plated dishes"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Plating Artistry</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 5 - Large Vertical -->
+          <div class="gallery-item lg vertical">
+            <img
+              src="./assets/interior-design.jpg"
+              alt="Interior design"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Interior Design</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80"
+              alt="Bread making"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Bread Making</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 7 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&q=80"
+              alt="Butter chicken"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Butter Chicken</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 8 - Large -->
+          <div class="gallery-item lg">
+            <img
+              src="./assets/dining.jpg"
+              alt="Dining experience"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Dining Experience</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 9 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400&q=80"
+              alt="Beverages"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Beverages</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 10 -->
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80"
+              alt="Desserts"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Desserts</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 11 -->
+          <div class="gallery-item">
+            <img
+              src="./assets/spice-selection.jpg"
+              alt="Spices"
+            />
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <i class="bi bi-zoom-in"></i>
+                <p>Spice Selection</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer id="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand mb-3">
+              Spice<span style="color: var(--saffron)">Trail</span>
+            </div>
+            <p class="mb-4">
+              Bringing the soul of India's spice routes to your table since
+              1998.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="social-icon"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="https://www.x.com/" class="social-icon"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a href="https://www.youtube.com/" class="social-icon"
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Visit</h6>
+            <ul class="list-unstyled">
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="events.html">Private Dining</a></li>
+              <li>
+                <a href="spice_trail_restaurant.html#reservations"
+                  >Reservations</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6>Stay Updated</h6>
+            <p class="mb-3">
+              Join our mailing list for recipes, events and exclusive offers.
+            </p>
+            <div class="d-flex gap-0">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Your email address"
+              />
+              <button class="btn-saffron btn"><span>Subscribe</span></button>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p style="font-size: 0.75rem; margin: 0">
+              © 2025 Spice Trail Restaurant. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" style="font-size: 0.75rem; margin-right: 1.5rem"
+              >Privacy Policy</a
+            >
+            <a href="#" style="font-size: 0.75rem">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════ BACK TO TOP ══════════════ -->
+    <button
+      id="backTop"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

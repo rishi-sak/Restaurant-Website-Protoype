@@ -1,0 +1,1816 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spice Trail — Authentic Indian Restaurant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="home-page">
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#">Spice<span>Trail</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item ms-2" id="authNavItem">
+              <button
+                class="btn-saffron btn"
+                onclick="openAuth()"
+                style="
+                  padding: 0.5rem 1.2rem;
+                  font-size: 0.7rem;
+                  letter-spacing: 0.15em;
+                "
+              >
+                <span>Sign In</span>
+              </button>
+            </li>
+            <li class="nav-item ms-2 d-none" id="userNavItem">
+              <div class="dropdown">
+                <button
+                  class="btn-dark-gold btn dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  style="
+                    padding: 0.5rem 1.2rem;
+                    font-size: 0.7rem;
+                    letter-spacing: 0.15em;
+                    color: var(--gold);
+                  "
+                >
+                  <i class="bi bi-person-circle me-1"></i
+                  ><span id="navUserName">Guest</span>
+                </button>
+                <ul
+                  class="dropdown-menu dropdown-menu-end"
+                  style="
+                    border-radius: 0;
+                    border: 1px solid var(--border-warm);
+                    min-width: 180px;
+                  "
+                >
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#dashboard"
+                      onclick="showDashboard()"
+                      ><i class="bi bi-calendar-check me-2"></i>My Bookings</a
+                    >
+                  </li>
+                  <li>
+                    <hr class="dropdown-divider" />
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" onclick="logout()"
+                      ><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section id="hero">
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-lg-8">
+            <!---- <div class="hero-tag fade-in-up">Est. 1998 · Mumbai, India</div>-->
+            <h1 class="hero-title fade-in-up delay-1">
+              A Journey<br />Through <em>India's</em><br />Spice Routes
+            </h1>
+            <p class="hero-sub mt-4 mb-5 fade-in-up delay-2">
+              Every dish tells a story of ancient recipes, fresh spices, and the
+              warmth of Indian hospitality — served in the heart of the city.
+            </p>
+            <div class="d-flex flex-wrap gap-3 fade-in-up delay-3">
+              <a href="#reservations" class="btn-saffron btn"
+                ><span>Reserve a Table</span></a
+              >
+              <a href="#menu" class="btn-outline-ivory btn">Explore Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════ LOYALTY STRIP ══════════════ -->
+    <div id="loyalty">
+      <p>
+        🎁 Join our <a href="#">Spice Circle loyalty programme</a> and earn
+        points on every visit — redeemable for exclusive rewards.
+      </p>
+    </div>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="about-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&q=80"
+                alt="Restaurant interior"
+              />
+              <div class="about-img-badge">
+                <span class="num">25+</span>
+                <span class="lbl">Years</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 offset-lg-1">
+            <div class="ornament left">Our Story</div>
+            <h2
+              class="display-font"
+              style="
+                font-size: 3rem;
+                font-weight: 300;
+                line-height: 1.15;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Rooted in Tradition,<br /><em>Crafted with Passion</em>
+            </h2>
+            <p
+              style="
+                color: var(--text-muted-warm);
+                line-height: 1.9;
+                font-size: 0.88rem;
+                margin-bottom: 1.2rem;
+              "
+            >
+              Spice Trail was born from a dream — to bring the soul of India's
+              diverse culinary heritage to a single table. Our founder, Meena
+              Sharma, left her home in Rajasthan carrying handwritten recipe
+              cards passed down through four generations.
+            </p>
+            <p
+              style="
+                color: var(--text-muted-warm);
+                line-height: 1.9;
+                font-size: 0.88rem;
+                margin-bottom: 2.5rem;
+              "
+            >
+              Today, our kitchen breathes life into those heirlooms: slow-cooked
+              dals fragrant with tempering, tandoor-kissed breads, and curries
+              that simmer for hours to achieve their depth of flavour. Every
+              plate is an act of remembrance and celebration.
+            </p>
+            <a href="#chef" class="btn-saffron btn"
+              ><span>Meet Our Chef</span></a
+            >
+          </div>
+        </div>
+        <!-- Stats -->
+        <div
+          class="row mt-6 mt-5 pt-5 border-top"
+          style="border-color: var(--border-warm) !important"
+        >
+          <div class="col-6 col-md-3">
+            <div class="stat-item">
+              <div class="num">80+</div>
+              <div class="lbl">Dishes on Menu</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item">
+              <div class="num">25</div>
+              <div class="lbl">Years of Service</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item">
+              <div class="num">12</div>
+              <div class="lbl">Regional Cuisines</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item">
+              <div class="num">4.9★</div>
+              <div class="lbl">Average Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ MENU ══════════════ -->
+    <section id="menu">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Culinary Journey</div>
+          <h2
+            class="display-font"
+            style="font-size: 3rem; font-weight: 300; color: #fff"
+          >
+            Our <em style="color: var(--saffron-light)">Signature</em> Menu
+          </h2>
+          <div class="section-divider mt-3"></div>
+          <p
+            style="
+              color: rgba(255, 255, 255, 0.55);
+              font-size: 0.85rem;
+              max-width: 500px;
+              margin: 0 auto;
+            "
+          >
+            Crafted from age-old recipes, using spices sourced directly from
+            farms across India.
+          </p>
+        </div>
+
+        <ul class="nav menu-tabs justify-content-center mb-4" id="menuTab">
+          <li class="nav-item">
+            <button
+              class="nav-link active"
+              data-bs-toggle="tab"
+              data-bs-target="#starters"
+            >
+              Starters
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#mains"
+            >
+              Mains
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#breads"
+            >
+              Breads & Rice
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#desserts"
+            >
+              Desserts
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#drinks"
+            >
+              Drinks
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="menuTabContent">
+          <!-- Starters -->
+          <div class="tab-pane fade show active" id="starters">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=200&q=80"
+                    alt="Samosa"
+                  />
+                  <div>
+                    <h6>
+                      Punjabi Samosa <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Crispy pastry filled with spiced potatoes and peas, served
+                      with tamarind chutney.
+                    </p>
+                    <span class="price">₹180</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1625398407796-82650a8c135f?w=200&q=80"
+                    alt="Seekh Kebab"
+                  />
+                  <div>
+                    <h6>
+                      Seekh Kebab <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Minced lamb with garam masala, herbs, grilled over
+                      charcoal in tandoor.
+                    </p>
+                    <span class="price">₹420</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=200&q=80"
+                    alt="Pani Puri"
+                  />
+                  <div>
+                    <h6>
+                      Pani Puri <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Hollow crispy shells filled with tangy tamarind water,
+                      chickpeas and chutney.
+                    </p>
+                    <span class="price">₹160</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=200&q=80"
+                    alt="Paneer Tikka"
+                  />
+                  <div>
+                    <h6>
+                      Paneer Tikka
+                      <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Marinated cottage cheese cubes grilled in tandoor with
+                      peppers and onions.
+                    </p>
+                    <span class="price">₹380</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=200&q=80"
+                    alt="Dahi Puri"
+                  />
+                  <div>
+                    <h6>
+                      Dahi Puri <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Crispy shells with yoghurt, sev, tamarind, and fresh
+                      coriander chutney.
+                    </p>
+                    <span class="price">₹180</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=80"
+                    alt="Chicken 65"
+                  />
+                  <div>
+                    <h6>
+                      Chicken 65 <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Deep-fried chicken marinated in red chillies, yoghurt and
+                      curry leaves. A South Indian classic.
+                    </p>
+                    <span class="price">₹460</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Mains -->
+          <div class="tab-pane fade" id="mains">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&q=80"
+                    alt="Butter Chicken"
+                  />
+                  <div>
+                    <h6>
+                      Murgh Makhani <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Slow-cooked chicken in rich tomato-cream sauce with
+                      fenugreek and butter.
+                    </p>
+                    <span class="price">₹580</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=200&q=80"
+                    alt="Rogan Josh"
+                  />
+                  <div>
+                    <h6>
+                      Rogan Josh <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Kashmiri slow-braised lamb with whole spices, Kashmiri
+                      chilli and dry ginger.
+                    </p>
+                    <span class="price">₹680</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=200&q=80"
+                    alt="Dal Makhani"
+                  />
+                  <div>
+                    <h6>
+                      Dal Makhani <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Black lentils simmered overnight with cream and butter. A
+                      Punjab staple.
+                    </p>
+                    <span class="price">₹380</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=200&q=80"
+                    alt="Biryani"
+                  />
+                  <div>
+                    <h6>
+                      Hyderabadi Biryani
+                      <span class="badge-spice medium">Medium</span>
+                    </h6>
+                    <p>
+                      Dum-cooked fragrant basmati with marinated chicken,
+                      saffron and fried onions.
+                    </p>
+                    <span class="price">₹720</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80"
+                    alt="Palak Paneer"
+                  />
+                  <div>
+                    <h6>
+                      Palak Paneer <span class="badge-spice mild">Mild</span>
+                    </h6>
+                    <p>
+                      Fresh cottage cheese in velvety spinach gravy tempered
+                      with cumin and garlic.
+                    </p>
+                    <span class="price">₹420</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=200&q=80"
+                    alt="Prawn Masala"
+                  />
+                  <div>
+                    <h6>
+                      Goan Prawn Masala
+                      <span class="badge-spice hot">Spicy</span>
+                    </h6>
+                    <p>
+                      Tiger prawns cooked in coconut-based masala with kokum and
+                      fresh curry leaves.
+                    </p>
+                    <span class="price">₹820</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Breads & Rice -->
+          <div class="tab-pane fade" id="breads">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1509358271058-acd22cc93898?w=200&q=80"
+                    alt="Garlic Naan"
+                  />
+                  <div>
+                    <h6>Garlic Butter Naan</h6>
+                    <p>
+                      Leavened bread brushed with garlic-infused butter, baked
+                      in tandoor.
+                    </p>
+                    <span class="price">₹120</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=80"
+                    alt="Laccha Paratha"
+                  />
+                  <div>
+                    <h6>Laccha Paratha</h6>
+                    <p>
+                      Multi-layered whole-wheat flatbread, flaky and pan-roasted
+                      with ghee.
+                    </p>
+                    <span class="price">₹100</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=200&q=80"
+                    alt="Jeera Rice"
+                  />
+                  <div>
+                    <h6>Jeera Rice</h6>
+                    <p>
+                      Fragrant basmati steamed with cumin seeds and whole
+                      spices.
+                    </p>
+                    <span class="price">₹200</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&q=80"
+                    alt="Stuffed Kulcha"
+                  />
+                  <div>
+                    <h6>Amritsari Kulcha</h6>
+                    <p>
+                      Oven-baked fluffy bread stuffed with spiced potatoes and
+                      onion.
+                    </p>
+                    <span class="price">₹160</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Desserts -->
+          <div class="tab-pane fade" id="desserts">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=200&q=80"
+                    alt="Gulab Jamun"
+                  />
+                  <div>
+                    <h6>Gulab Jamun</h6>
+                    <p>
+                      Soft milk-solid dumplings soaked in rose-flavoured sugar
+                      syrup. Served warm.
+                    </p>
+                    <span class="price">₹200</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=200&q=80"
+                    alt="Kulfi"
+                  />
+                  <div>
+                    <h6>Pistachio Kulfi</h6>
+                    <p>
+                      Dense, slow-frozen Indian ice cream with cardamom and
+                      crushed pistachios.
+                    </p>
+                    <span class="price">₹220</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1548365328-8c6db3220e4c?w=200&q=80"
+                    alt="Kheer"
+                  />
+                  <div>
+                    <h6>Saffron Kheer</h6>
+                    <p>
+                      Slow-cooked rice pudding with saffron, almonds, and
+                      rosewater.
+                    </p>
+                    <span class="price">₹220</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&q=80"
+                    alt="Rasgulla"
+                  />
+                  <div>
+                    <h6>Mishti Doi Rasgulla</h6>
+                    <p>
+                      Spongy chhena balls in light syrup, served with sweetened
+                      Bengali yoghurt.
+                    </p>
+                    <span class="price">₹240</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Drinks -->
+          <div class="tab-pane fade" id="drinks">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1545496169-1e0d6f30e0be?w=200&q=80"
+                    alt="Lassi"
+                  />
+                  <div>
+                    <h6>Rose Lassi</h6>
+                    <p>
+                      Chilled yoghurt blended with rose essence, sugar, and
+                      crushed ice.
+                    </p>
+                    <span class="price">₹160</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=200&q=80"
+                    alt="Chai"
+                  />
+                  <div>
+                    <h6>Masala Chai</h6>
+                    <p>
+                      Spiced tea brewed with ginger, cardamom, cloves and Assam
+                      tea leaves.
+                    </p>
+                    <span class="price">₹100</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&q=80"
+                    alt="Mango Lassi"
+                  />
+                  <div>
+                    <h6>Alphonso Mango Lassi</h6>
+                    <p>
+                      Seasonal Alphonso mango blended with hung curd and a touch
+                      of cardamom.
+                    </p>
+                    <span class="price">₹200</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="dish-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=200&q=80"
+                    alt="Jal Jeera"
+                  />
+                  <div>
+                    <h6>Jal Jeera Cooler</h6>
+                    <p>
+                      Refreshing chilled cumin-mint-lemon drink — the classic
+                      Indian digestif.
+                    </p>
+                    <span class="price">₹120</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="#" class="btn-saffron btn"
+            ><span>Download Full Menu PDF</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CHEF ══════════════ -->
+    <section id="chef" style="background: var(--warm-dark); padding: 7rem 0">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="ornament left" style="color: var(--gold)">
+              From the Kitchen
+            </div>
+            <h2
+              class="display-font"
+              style="
+                font-size: 3rem;
+                font-weight: 300;
+                color: #fff;
+                line-height: 1.15;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Chef Arjun<br /><em style="color: var(--saffron-light)"
+                >Malhotra</em
+              >
+            </h2>
+            <p
+              style="
+                color: rgba(255, 255, 255, 0.65);
+                font-size: 0.88rem;
+                line-height: 1.9;
+                margin-bottom: 1.2rem;
+              "
+            >
+              A culinary graduate of IHM Mumbai, Chef Arjun spent a decade
+              training under legendary chefs in Lucknow, Kolkata, and Kerala
+              before returning to lead our kitchen in 2014.
+            </p>
+            <p
+              style="
+                color: rgba(255, 255, 255, 0.65);
+                font-size: 0.88rem;
+                line-height: 1.9;
+                margin-bottom: 2rem;
+              "
+            >
+              His philosophy:
+              <em style="color: var(--saffron-light)"
+                >"The spice is not the flavour — it is the memory."</em
+              >
+              Every dish at Spice Trail is a meditation on that belief.
+            </p>
+            <div class="d-flex gap-4 flex-wrap">
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Cormorant Garamond&quot;, serif;
+                    font-size: 2rem;
+                    color: var(--saffron-light);
+                    font-weight: 700;
+                  "
+                >
+                  18+
+                </div>
+                <div
+                  style="
+                    font-size: 0.68rem;
+                    letter-spacing: 0.18em;
+                    text-transform: uppercase;
+                    color: rgba(255, 255, 255, 0.4);
+                  "
+                >
+                  Years Experience
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Cormorant Garamond&quot;, serif;
+                    font-size: 2rem;
+                    color: var(--saffron-light);
+                    font-weight: 700;
+                  "
+                >
+                  3
+                </div>
+                <div
+                  style="
+                    font-size: 0.68rem;
+                    letter-spacing: 0.18em;
+                    text-transform: uppercase;
+                    color: rgba(255, 255, 255, 0.4);
+                  "
+                >
+                  Awards Won
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Cormorant Garamond&quot;, serif;
+                    font-size: 2rem;
+                    color: var(--saffron-light);
+                    font-weight: 700;
+                  "
+                >
+                  4
+                </div>
+                <div
+                  style="
+                    font-size: 0.68rem;
+                    letter-spacing: 0.18em;
+                    text-transform: uppercase;
+                    color: rgba(255, 255, 255, 0.4);
+                  "
+                >
+                  Cookbooks Authored
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="./assets/chef.jpg"
+              alt="Chef Arjun Malhotra"
+              class="founder-img fade-in-right"
+              style="
+                width: 100%;
+                height: 500px;
+                object-fit: cover;
+                border-radius: 8px;
+                display: block;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ SPECIALS ══════════════ -->
+    <section id="specials">
+      <div class="container text-center">
+        <div class="ornament justify-content-center" style="color: var(--gold)">
+          Limited Time
+        </div>
+        <h2
+          class="display-font"
+          style="
+            font-size: 3rem;
+            font-weight: 300;
+            color: #fff;
+            margin-bottom: 1rem;
+          "
+        >
+          Sunday <em style="color: var(--saffron-light)">Thali Feast</em>
+        </h2>
+        <p
+          style="
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 0.9rem;
+            max-width: 520px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.8;
+          "
+        >
+          Every Sunday, indulge in our unlimited Thali — 12 dishes including 3
+          curries, dal, raita, pickle, papad, dessert and bread. ₹999 per
+          person.
+        </p>
+        <a href="#reservations" class="btn-saffron btn"
+          ><span>Book for Sunday</span></a
+        >
+      </div>
+    </section>
+
+    <!-- ══════════════ GALLERY ══════════════ -->
+    <section id="gallery">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Visual Feast</div>
+          <h2 class="display-font" style="font-size: 3rem; font-weight: 300">
+            Through Our <em>Lens</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item" style="height: 400px">
+            <img
+              src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80"
+              alt="Food"
+            />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item" style="height: 192px">
+            <img
+              src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500&q=80"
+              alt="Decor"
+            />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item" style="height: 192px">
+            <img
+              src="https://images.unsplash.com/photo-1503764654157-72d979d9af2f?w=500&q=80"
+              alt="Spices"
+            />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item" style="height: 192px">
+            <img
+              src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80"
+              alt="Biryani"
+            />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+          <div class="gallery-item" style="height: 192px">
+            <img
+              src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=80"
+              alt="Curry"
+            />
+            <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ EVENTS ══════════════ -->
+    <section id="events">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">
+            Experiences & Events
+          </div>
+          <h2 class="display-font" style="font-size: 3rem; font-weight: 300">
+            Celebrate with <em>Us</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="event-card">
+              <img src="./assets/Diwali.jpg" alt="Diwali Dinner" />
+              <div class="card-body">
+                <div class="event-date">
+                  <i class="bi bi-calendar3 me-1"></i>Nov 1, 2025
+                </div>
+                <h5>Diwali Grand Feast</h5>
+                <p
+                  style="
+                    font-size: 0.82rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.8;
+                    margin-bottom: 1.2rem;
+                  "
+                >
+                  A spectacular 6-course celebratory dinner with live tabla
+                  music, decorated with diyas and flowers.
+                </p>
+                <a href="#reservations" class="btn-saffron btn btn-sm"
+                  ><span>Reserve Seats</span></a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="event-card">
+              <img src="./assets/cooking classes.jpg" alt="Cooking Class" />
+              <div class="card-body">
+                <div class="event-date">
+                  <i class="bi bi-calendar3 me-1"></i>Every Saturday
+                </div>
+                <h5>Spice Trail Cooking Class</h5>
+                <p
+                  style="
+                    font-size: 0.82rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.8;
+                    margin-bottom: 1.2rem;
+                  "
+                >
+                  Learn the secrets of Indian cooking from Chef Arjun. Small
+                  groups, hands-on sessions every Saturday morning.
+                </p>
+                <a href="#" class="btn-saffron btn btn-sm"
+                  ><span>Book a Class</span></a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="event-card">
+              <img src="./assets/dining.jpg" alt="Private Dining" />
+              <div class="card-body">
+                <div class="event-date">
+                  <i class="bi bi-calendar3 me-1"></i>By Appointment
+                </div>
+                <h5>Private Dining & Catering</h5>
+                <p
+                  style="
+                    font-size: 0.82rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.8;
+                    margin-bottom: 1.2rem;
+                  "
+                >
+                  Exclusive private room for corporate dinners, weddings, and
+                  milestone celebrations. Custom menus available.
+                </p>
+                <a href="#contact" class="btn-saffron btn btn-sm"
+                  ><span>Enquire Now</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ RESERVATIONS ══════════════ -->
+    <section id="reservations">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-4">
+            <div class="ornament left">Book a Table</div>
+            <h2
+              class="display-font"
+              style="
+                font-size: 2.8rem;
+                font-weight: 300;
+                line-height: 1.2;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Reserve Your <em>Evening</em>
+            </h2>
+            <p
+              style="
+                color: var(--text-muted-warm);
+                font-size: 0.85rem;
+                line-height: 1.9;
+                margin-bottom: 2rem;
+              "
+            >
+              We recommend booking in advance, especially for weekends. Our team
+              will confirm your reservation within 30 minutes.
+            </p>
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-clock"></i></div>
+              <div>
+                <h6>Opening Hours</h6>
+                <p>Mon–Thu: 12pm – 10:30pm<br />Fri–Sun: 11am – 11:30pm</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-telephone"></i></div>
+              <div>
+                <h6>Call Us</h6>
+                <p>+91 98200 12345</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="res-form-wrap">
+              <h5
+                class="display-font"
+                style="
+                  font-size: 1.6rem;
+                  font-weight: 400;
+                  margin-bottom: 0.3rem;
+                "
+              >
+                Make a Reservation
+              </h5>
+              <p
+                style="
+                  font-size: 0.75rem;
+                  color: var(--text-muted-warm);
+                  margin-bottom: 2rem;
+                  letter-spacing: 0.08em;
+                "
+              >
+                All fields are required.
+                <span id="loginHint" style="color: var(--saffron)"
+                  >Please
+                  <a href="#" onclick="openAuth()" style="color: var(--saffron)"
+                    >sign in</a
+                  >
+                  to save your booking to your profile.</span
+                >
+              </p>
+
+              <form id="reservationForm" onsubmit="submitReservation(event)">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="res-fname"
+                      placeholder="Priya"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="res-lname"
+                      placeholder="Sharma"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="res-email"
+                      placeholder="priya@example.com"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone Number</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="res-phone"
+                      placeholder="+91 98xxx xxxxx"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label">Date</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="res-date"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label">Time</label>
+                    <select class="form-select" id="res-time" required>
+                      <option value="">Select time</option>
+                      <option>12:00 PM</option>
+                      <option>12:30 PM</option>
+                      <option>1:00 PM</option>
+                      <option>1:30 PM</option>
+                      <option>7:00 PM</option>
+                      <option>7:30 PM</option>
+                      <option>8:00 PM</option>
+                      <option>8:30 PM</option>
+                      <option>9:00 PM</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label">Guests</label>
+                    <select class="form-select" id="res-guests" required>
+                      <option value="">Select</option>
+                      <option>1</option>
+                      <option>2</option>
+                      <option>3</option>
+                      <option>4</option>
+                      <option>5</option>
+                      <option>6</option>
+                      <option>7+</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Special Requests</label>
+                    <textarea
+                      class="form-control"
+                      id="res-notes"
+                      rows="3"
+                      placeholder="Dietary requirements, seating preferences, occasion…"
+                    ></textarea>
+                  </div>
+                  <div class="col-12 mt-2">
+                    <button type="submit" class="btn-saffron btn w-100">
+                      <span>Confirm Reservation</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+              <div
+                id="resSuccess"
+                class="d-none mt-3"
+                style="
+                  background: rgba(80, 180, 80, 0.1);
+                  border: 1px solid rgba(80, 180, 80, 0.3);
+                  padding: 1.2rem;
+                  text-align: center;
+                "
+              >
+                <i class="bi bi-check-circle text-success fs-3"></i>
+                <p
+                  class="mt-2"
+                  style="font-size: 0.85rem; color: #4caf50; font-weight: 600"
+                >
+                  Your reservation has been received! We'll confirm within 30
+                  minutes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ DASHBOARD (visible when logged in) ══════════════ -->
+    <section id="dashboard">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between mb-5">
+          <div>
+            <div class="ornament left">Member Area</div>
+            <h2
+              class="display-font"
+              style="font-size: 2.5rem; font-weight: 300"
+            >
+              Welcome, <em id="dashName">Guest</em>
+            </h2>
+          </div>
+          <button class="btn-saffron btn" onclick="openReservationFromDash()">
+            <span>+ New Reservation</span>
+          </button>
+        </div>
+        <div class="row g-4" id="bookingsContainer">
+          <!-- populated by JS -->
+        </div>
+        <div id="noBookings" class="text-center py-5 d-none">
+          <i
+            class="bi bi-calendar-x"
+            style="font-size: 2.5rem; color: var(--text-muted-warm)"
+          ></i>
+          <p
+            class="mt-3"
+            style="color: var(--text-muted-warm); font-size: 0.9rem"
+          >
+            No reservations yet. Make your first booking!
+          </p>
+          <a href="#reservations" class="btn-saffron btn mt-2"
+            ><span>Book a Table</span></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ REVIEWS ══════════════ -->
+    <section id="reviews">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div
+            class="ornament justify-content-center"
+            style="color: var(--gold)"
+          >
+            Guest Voices
+          </div>
+          <h2
+            class="display-font"
+            style="font-size: 3rem; font-weight: 300; color: #fff"
+          >
+            What Our <em style="color: var(--saffron-light)">Guests Say</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="review-card">
+              <div class="quote-icon">"</div>
+              <img
+                class="guest-image"
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80"
+                alt="Guest"
+              />
+              <div class="stars"><span class="rated-stars">★★★★</span>☆</div>
+              <p>
+                "The Rogan Josh took me straight back to Srinagar. Perfectly
+                spiced, beautifully presented. The ambience alone is worth the
+                visit — this is how Indian dining should feel."
+              </p>
+              <div class="mt-3 reviewer">— Rahul Mehta, Mumbai</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="review-card">
+              <div class="quote-icon">"</div>
+              <img
+                class="guest-image"
+                src="./assets/ananya.jpg"
+                alt="Guest"
+              />
+              <div class="stars"><span class="rated-stars">★★★★</span>☆</div>
+              <p>
+                "Came for our anniversary dinner and were blown away. Chef Arjun
+                personally came to our table. The saffron kheer was the best I
+                have ever tasted — anywhere in the world."
+              </p>
+              <div class="mt-3 reviewer">— Ananya & Vikram Patel</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="review-card">
+              <div class="quote-icon">"</div>
+              <img
+                class="guest-image"
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80"
+                alt="Guest"
+              />
+              <div class="stars"><span class="rated-stars">★★★</span>★★</div>
+              <p>
+                "I attend the Saturday cooking class every month. Chef's
+                teaching style is patient and fun. I've learned dishes I never
+                thought I could make. An absolute gem of a place."
+              </p>
+              <div class="mt-3 reviewer">— Sunita Krishnan, Pune</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ BLOG ══════════════ -->
+    <section id="blog">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Stories & Recipes</div>
+          <h2 class="display-font" style="font-size: 3rem; font-weight: 300">
+            From Our <em>Kitchen Diaries</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="blog-card">
+              <img
+                src="https://images.unsplash.com/photo-1503764654157-72d979d9af2f?w=600&q=80"
+                alt="Spices"
+              />
+              <div class="card-body">
+                <div class="tag">Ingredients</div>
+                <h6>The Seven Sacred Spices of Indian Cooking</h6>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.7;
+                    margin: 0.5rem 0 1rem;
+                  "
+                >
+                  From turmeric's healing gold to the smokiness of black
+                  cardamom — a guide to stocking your masala dabba.
+                </p>
+                <div class="meta">
+                  <i class="bi bi-calendar3 me-1"></i>Oct 12, 2025 &nbsp;·&nbsp;
+                  5 min read
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="blog-card">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80"
+                alt="Biryani"
+              />
+              <div class="card-body">
+                <div class="tag">Recipe</div>
+                <h6>Chef Arjun's Secrets to the Perfect Dum Biryani</h6>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.7;
+                    margin: 0.5rem 0 1rem;
+                  "
+                >
+                  The dum technique — sealing the pot and slow-cooking over coal
+                  — is an art form. Here's how to master it at home.
+                </p>
+                <div class="meta">
+                  <i class="bi bi-calendar3 me-1"></i>Sep 28, 2025 &nbsp;·&nbsp;
+                  8 min read
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="blog-card">
+              <img
+                src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=600&q=80"
+                alt="Dal"
+              />
+              <div class="card-body">
+                <div class="tag">Culture</div>
+                <h6>Why Dal Makhani Takes 18 Hours to Make ?</h6>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--text-muted-warm);
+                    line-height: 1.7;
+                    margin: 0.5rem 0 1rem;
+                  "
+                >
+                  Patience is the secret ingredient. A deep dive into Punjabi
+                  slow-cooking philosophy and what makes overnight dal
+                  extraordinary.
+                </p>
+                <div class="meta">
+                  <i class="bi bi-calendar3 me-1"></i>Sep 5, 2025 &nbsp;·&nbsp;
+                  6 min read
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section id="contact">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="ornament justify-content-center">Find Us</div>
+          <h2 class="display-font" style="font-size: 3rem; font-weight: 300">
+            Get in <em>Touch</em>
+          </h2>
+          <div class="section-divider mt-3"></div>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <h6>Address</h6>
+                <p>
+                  42 Spice Lane, Bandra West<br />Mumbai, Maharashtra 400050
+                </p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-telephone"></i></div>
+              <div>
+                <h6>Phone</h6>
+                <p>+91 98200 12345</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-envelope"></i></div>
+              <div>
+                <h6>Email</h6>
+                <p>hello@spicetrailrestaurant.in</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon"><i class="bi bi-clock"></i></div>
+              <div>
+                <h6>Hours</h6>
+                <p>Mon–Thu: 12pm – 10:30pm<br />Fri–Sun: 11am – 11:30pm</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="map-placeholder">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15183.048453680925!2d72.81933309220507!3d19.054499045242462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e123f8d27b%3A0x437996b49a236a78!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e1!3m2!1sen!2sin!4v1776588281294!5m2!1sen!2sin"
+                width="100%"
+                height="400"
+                style="border: 0; border-radius: 8px"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer id="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand mb-3">
+              Spice<span style="color: var(--saffron)">Trail</span>
+            </div>
+            <p class="mb-4">
+              Bringing the soul of India's spice routes to your table since
+              1998. Authentic flavours, warm hospitality.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="https://www.facebook.com/" class="social-icon"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="https://www.x.com/" class="social-icon"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a href="https://www.youtube.com/" class="social-icon"
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6>Visit</h6>
+            <ul class="list-unstyled">
+              <li><a href="#reservations">Reservations</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="events.html">Private Dining</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6>Stay Updated</h6>
+            <p class="mb-3">
+              Join our mailing list for recipes, events and exclusive offers.
+            </p>
+            <div class="d-flex gap-0">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Your email address"
+              />
+              <button class="btn-saffron btn"><span>Subscribe</span></button>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p style="font-size: 0.75rem; margin: 0">
+              © 2025 Spice Trail Restaurant. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" style="font-size: 0.75rem; margin-right: 1.5rem"
+              >Privacy Policy</a
+            >
+            <a href="#" style="font-size: 0.75rem">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════ BACK TO TOP ══════════════ -->
+    <button
+      id="backTop"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- ══════════════ AUTH MODAL ══════════════ -->
+    <div class="modal fade auth-modal" id="authModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered" style="max-width: 440px">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <div
+                style="
+                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-size: 1.5rem;
+                  font-weight: 600;
+                "
+              >
+                Spice<span style="color: var(--saffron)">Trail</span>
+              </div>
+              <div
+                style="
+                  font-size: 0.7rem;
+                  letter-spacing: 0.18em;
+                  text-transform: uppercase;
+                  color: var(--text-muted-warm);
+                "
+              >
+                Member Portal
+              </div>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <ul class="nav auth-tabs mb-4" id="authTab">
+              <li class="nav-item">
+                <button
+                  class="nav-link active"
+                  data-bs-toggle="tab"
+                  data-bs-target="#loginTab"
+                >
+                  Sign In
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="tab"
+                  data-bs-target="#signupTab"
+                >
+                  Create Account
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content" id="authTabContent">
+              <!-- LOGIN -->
+              <div class="tab-pane fade show active" id="loginTab">
+                <form onsubmit="doLogin(event)">
+                  <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="login-email"
+                      placeholder="your@email.com"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input
+                      type="password"
+                      class="form-control"
+                      id="login-pass"
+                      placeholder="••••••••"
+                      required
+                    />
+                  </div>
+                  <div
+                    id="loginError"
+                    class="d-none"
+                    style="
+                      font-size: 0.78rem;
+                      color: #e05555;
+                      margin-bottom: 0.75rem;
+                    "
+                  ></div>
+                  <button type="submit" class="btn-saffron btn w-100 mt-1">
+                    <span>Sign In to Your Account</span>
+                  </button>
+                  <p
+                    class="text-center mt-3"
+                    style="font-size: 0.78rem; color: var(--text-muted-warm)"
+                  >
+                    Don't have an account?
+                    <a
+                      href="#"
+                      onclick="switchToSignup()"
+                      style="color: var(--saffron)"
+                      >Create one free</a
+                    >
+                  </p>
+                </form>
+              </div>
+              <!-- SIGNUP -->
+              <div class="tab-pane fade" id="signupTab">
+                <form onsubmit="doSignup(event)">
+                  <div class="row g-3">
+                    <div class="col-6">
+                      <label class="form-label">First Name</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="su-fname"
+                        placeholder="Priya"
+                        required
+                      />
+                    </div>
+                    <div class="col-6">
+                      <label class="form-label">Last Name</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="su-lname"
+                        placeholder="Sharma"
+                        required
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Email Address</label>
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="su-email"
+                        placeholder="your@email.com"
+                        required
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Phone Number</label>
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="su-phone"
+                        placeholder="+91 98xxx xxxxx"
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Password</label>
+                      <input
+                        type="password"
+                        class="form-control"
+                        id="su-pass"
+                        placeholder="Min. 6 characters"
+                        required
+                      />
+                    </div>
+                    <div
+                      id="signupError"
+                      class="col-12 d-none"
+                      style="font-size: 0.78rem; color: #e05555"
+                    ></div>
+                    <div class="col-12">
+                      <button type="submit" class="btn-saffron btn w-100">
+                        <span>Create Free Account</span>
+                      </button>
+                    </div>
+                  </div>
+                  <p
+                    class="text-center mt-3"
+                    style="font-size: 0.75rem; color: var(--text-muted-warm)"
+                  >
+                    Already have an account?
+                    <a
+                      href="#"
+                      onclick="switchToLogin()"
+                      style="color: var(--saffron)"
+                      >Sign in</a
+                    >
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
